@@ -1,0 +1,8 @@
+com\example\booklibrary\exception\GlobalExceptionHandler.class
+com\example\booklibrary\service\BookService.class
+com\example\booklibrary\controller\BookController.class
+com\example\booklibrary\model\Book$Genre.class
+com\example\booklibrary\BookLibraryApplication.class
+com\example\booklibrary\model\Book.class
+com\example\booklibrary\exception\BookNotFoundException.class
+com\example\booklibrary\repository\BookRepository.class

@@ -1,0 +1,28 @@
+### Create a book
+POST http://localhost:8080/books
+Content-Type: application/json
+
+{
+  "title": "The Alchemist",
+  "author": "Paulo Coelho",
+  "genre": "FICTION",
+  "publishedDate": "1988-04-14",
+  "availabilityStatus": true
+}
+
+### Get all books
+GET http://localhost:8080/books
+
+### Get book by id
+GET http://localhost:8080/books/1
+
+### Update book (change title)
+PUT http://localhost:8080/books/1
+Content-Type: application/json
+
+{
+  "title": "The Alchemist — Revised"
+}
+
+### Delete book
+DELETE http://localhost:8080/books/1
